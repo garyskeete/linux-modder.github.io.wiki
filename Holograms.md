@@ -1,0 +1,3 @@
+With reference to Space going Holograms with/without particle integration of DNA in a supportive environment leading to regeneration and life extension for long voyages.
+With reference to Animation to Reality the usage of full immersement in virtual reality augmented reality to preform tasks and have command internally and a connection with the eventual synthetic clone which represents your gestalt
+Finally, respect given to overall concept of hologram built External Avatars equipment and lifesupport systems for ecosystems environments planets integration of what will be needed to support life on other planets flora and fauna water atmospheres geology formation through particle integration of encompassing hologram

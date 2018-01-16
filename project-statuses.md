@@ -5,7 +5,7 @@ The devastation caused by natural disasters the acts of God could be sought to b
 
 Project14
  Updated 5 hours ago
-The aspect of the ozone layer regarding types of pollution the addition of regulatory and dispersements that are safe to smokestakes fluid discharge and waste in general to make it biodegradable the addition of certain types of mathematics to act as deployment activators for purity and cleansing he aspect of looking at time release mechanisms regarding how much and when a staggered approach to release and a look at theurning of waste to present a type of fuel recycling the waste to prevent it from entering any waters and the control of mountains of trash that could be utilized as fuel with rapid biodegradable abilities and a look at previous attempts at pollution control in the skies the seas the land.
+The aspect of the ozone layer regarding types of pollution the addition of regulatory and dispersements that are safe to smokestakes fluid discharge and waste in general to make it biodegradable the addition of certain types of mathematics to act as deployment activators for purity and cleansing he aspect of looking at time release mechanisms regarding how much and when a staggered approach to release and a look at the burning of waste to present a type of fuel recycling the waste to prevent it from entering any waters and the control of mountains of trash that could be utilized as fuel with rapid biodegradable abilities and a look at previous attempts at pollution control in the skies the seas the land.
 
 
 Project13

@@ -1,0 +1,4 @@
+The response to different criteria relating to emergency situations that may occur the systematic repair reconfiguration restoration reincarnation resuscitation rebirth rejuvenation reoccurrence and readjustment 
+The sequencing operon and management of DNA criteria microscopic particles and elements and constituents of configurations in biology and chemistry to do with mathematical applications and physics
+The use of 3D Cartesian mapping pliable graphing mathematical grids applied to scenarios with animation and virtual reality offset with augmented reality to suffice for a connection to previously life sustaining activities that act as a template for biological film
+Polymerization self assembly scaffolds carbon bonding elemental design multifaceted nano medicine intelligent holographic particle infused nano bots

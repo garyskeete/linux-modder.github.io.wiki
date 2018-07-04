@@ -1,5 +1,5 @@
 Light continued
-
+Eigenvector
 Mathematical Solution-Teleportation of Photons
 In retrospect it has been said that light cannot be both a wave and a particle-problem
 In this mathematical demonstration involving particle motion and wave function we take the x axis in a horizontal linear reduced speed application line and combine two photons by entanglement in a juxtapositioned qubit

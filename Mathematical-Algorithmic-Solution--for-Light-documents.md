@@ -1,5 +1,5 @@
 Light continued
-Eigenvector
+Eigenvector https://en.m.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics
 Mathematical Solution-Teleportation of Photons
 In retrospect it has been said that light cannot be both a wave and a particle-problem
 In this mathematical demonstration involving particle motion and wave function we take the x axis in a horizontal linear reduced speed application line and combine two photons by entanglement in a juxtapositioned qubit
@@ -96,5 +96,4 @@ Resuscitation-A1
 5. A realization that as efficient as the message in brief may be the initial and foremost message is the ENTIRETY of the research applied in order of importance and thereby relevance to commit to the utmost purpose of revival.To ensure that everything in consideration was taken and applied to complete the entire spectrum of what could be considered life saving techniques.
 
 6. The initialization of synthetic beings that can be teleported holographically and regain shape and form and gestalt by particle integration forming a solid anatomy which can be reconfigured into particles and waves of light in a cyclical repetitive process - see chimeras-see perpetual motion clones and replacement shift workers for details of overall surveillance and observational coverage
-
 

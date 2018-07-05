@@ -35,6 +35,8 @@ Safe integration of a Symbiont Pilot Suit for teleportation and GeForce cushioni
  
 In solving the wave particle dilemma the variety of algorithms can be sought to revert to practical applications for proposed concepts in general also Symbiont GeForce suits for the pressure in cockpits and the collective variety of implementations needed for the forces and materials used in the overall concepts.
 
+https://www.space.com/35676-einstein-spooky-action-starlight-quantum-entanglement.html
+
 The combination of light emmitance with the teleported status of photon in time zones depending upon the curvature of the earth rotation and elements of mathematical physics chemistry and biology collaborations and combinations to formulate plans for reversal of events medically leading to demise
 Through the projection of animation previously used in virtual reality the rebirth of biological film brought to superimposed format to supersede illness ailments disease and injuries in a collaborative regenerative correlation.
 
@@ -96,4 +98,3 @@ Resuscitation-A1
 5. A realization that as efficient as the message in brief may be the initial and foremost message is the ENTIRETY of the research applied in order of importance and thereby relevance to commit to the utmost purpose of revival.To ensure that everything in consideration was taken and applied to complete the entire spectrum of what could be considered life saving techniques.
 
 6. The initialization of synthetic beings that can be teleported holographically and regain shape and form and gestalt by particle integration forming a solid anatomy which can be reconfigured into particles and waves of light in a cyclical repetitive process - see chimeras-see perpetual motion clones and replacement shift workers for details of overall surveillance and observational coverage
-

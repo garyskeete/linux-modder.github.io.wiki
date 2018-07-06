@@ -1,6 +1,6 @@
 Light continued
 Eigenvector https://en.m.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics
-Mathematical Solution-Teleportation of Photons
+Mathematical Solution-Teleportation of Photons Triginometry
 In retrospect it has been said that light cannot be both a wave and a particle-problem
 In this mathematical demonstration involving particle motion and wave function we take the x axis in a horizontal linear reduced speed application line and combine two photons by entanglement in a juxtapositioned qubit
 The results are in one aspect light is a particle on display

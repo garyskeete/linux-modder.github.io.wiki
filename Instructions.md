@@ -500,8 +500,8 @@ F=ma
 Function of F =(x1),(x2),(x3),(x4), -representing individual independent holograms
 ma= mass os hologram multiplied by speed of light in a mathematically constructed holographic vacuum adjusted to wave particle duality formula and synchronized through A Mathematical Solution in Differential Calculus
 
-  300,006 km/s speed of light particles
+    300,006 km/s speed of light particles
 
-3*10^8 speed of electromagnetic wave of light
+3*10^8 300,000 km/s speed of electromagnetic wave of light
 
-299.792 km/ speed of light in a vacuum
+299.792 km/s speed of light in a vacuum

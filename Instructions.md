@@ -198,8 +198,9 @@ The engine would be built alongside a quantum crystal fuel storage container sav
 The crystal storage would entail a formulation for adaptable mechanisms perhaps the crystals can also fuel a jet pack a generator an exoskeleton
 The added conceptual apparatus would be added in a virtual design for all engines machines equipment
 
+	299,792	300,006	300,000	Km/s
+Algorithms for the three different speeds of light- in a vacuum	As a particle	The wave	+photon levitation engine microscopic magnification of nano scale speed magnified for vertical lift engine and scramjet overlay superimposed and integrated with quantum teleportation and time zones for time travel		
 			
-			+photon levitation engine microscopic magnification of nano scale speed magnified for vertical lift engine and scramjet overlay superimposed and integrated with quantum teleportation and time zones for time travel
 Natural Green Forces include the physics of land sea air and space quantum mathematics chemistry biology psychology of warfare Weather control including storms and teleported meteor strike
 
 <body>

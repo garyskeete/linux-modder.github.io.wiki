@@ -514,3 +514,5 @@ As far as that can be seen into space by the most powerful telescope translated 
 Wounded Warriors and Regenerative Medicine
 In some cases it may appear that there are some patients that cannot be helped for example to restore muscle function.
 The idea as a concept is to realign the light emitting microscopic criteria in the body at a frequency where muscle function becomes more compatible
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3635110/

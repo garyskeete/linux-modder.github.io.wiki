@@ -516,3 +516,7 @@ In some cases it may appear that there are some patients that cannot be helped f
 The idea as a concept is to realign the light emitting microscopic criteria in the body at a frequency where muscle function becomes more compatible
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3635110/
+
+It’s the chemistry in the body that undergoes change and that alongside Regenerative Medicine would allow for the adaptation innovation and invention of pharmacology therapeutics devices and therapy natural synthetic organic inorganic chemical metallic solutions in physics and chemistry mathematical problem solving for biology
+
+So resynchronizing the speeds of light in a photonics regimen gives alternative in treatment safely administered

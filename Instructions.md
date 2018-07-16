@@ -510,3 +510,7 @@ ma= mass os hologram multiplied by speed of light in a mathematically constructe
 So the idea for scalar propulsion is to stack the three speed of light engine power outputs to be concurrently  as well as consecutive this will give the needed power to accelerate to speeds translating to light year travelling speeds to reach Alpha Centauri and other stars in record time
 
 As far as that can be seen into space by the most powerful telescope translated from distance to holographic and communications speed of a satellite then animation to reality
+
+Wounded Warriors and Regenerative Medicine
+In some cases it may appear that there are some patients that cannot be helped for example to restore muscle function.
+The idea as a concept is to realign the light emitting microscopic criteria in the body at a frequency where muscle function becomes more compatible

@@ -508,3 +508,5 @@ ma= mass os hologram multiplied by speed of light in a mathematically constructe
 299.792 km/s speed of light in a vacuum
 
 So the idea for scalar propulsion is to stack the three speed of light engine power outputs to be concurrently  as well as consecutive this will give the needed power to accelerate to speeds translating to light year travelling speeds to reach Alpha Centauri and other stars in record time
+
+As far as that can be seen into space by the most powerful telescope translated from distance to holographic and communications speed of a satellite then animation to reality

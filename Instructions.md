@@ -506,3 +506,5 @@ ma= mass os hologram multiplied by speed of light in a mathematically constructe
 3*10^8 300,000 km/s speed of electromagnetic wave of light
 
 299.792 km/s speed of light in a vacuum
+
+So the idea for scalar propulsion is to stack the three speed of light engine power outputs to be congruent as well as consecutive this will give the needed power to accelerate to speeds translating to light year travelling speeds to reach Alpha Centauri in record time

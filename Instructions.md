@@ -524,3 +524,5 @@ So resynchronizing the speeds of light in a photonics regimen gives alternative 
 Lightweight Exoskeleton sleeves for different parts of the anatomy
 
 The question is if metal can be changed into a flexible derivative of a synthetic polymer, can a compressor sleeve act as an exoskeleton?
+
+If needed holographics could be used to weaponized a star Operation Star of Bethlehem/Wormwood

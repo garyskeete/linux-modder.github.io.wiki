@@ -530,3 +530,4 @@ If needed holographics could be used to weaponized a star Operation Star of Beth
 Speed of Light Travel
 Upon reaching the speed of light  for the momentum kick is not only to reflect light but to alleviate the mass of the protons and carry a microscopic holographic message and coordinated information technology that can take a sample upon arrival at a new destination and deploy the holographics projecting them into animation to reality as is said in the mathematical model a three stage engine is proposed with the different properties and speeds of light combined
 Microscopically Grafting those stacked engines holographically into a photon and projecting it at telescopic speed.
+If the physical properties of Space are shown in a  Periodic Time Table of the Universe perhaps initiating a predetermination time for CHAT to be deployed when passing a planet would pick up new undiscovered previously DNA and elements

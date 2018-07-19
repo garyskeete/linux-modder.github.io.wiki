@@ -522,3 +522,5 @@ It’s the chemistry in the body that undergoes change and that alongside Regene
 So resynchronizing the speeds of light in a photonics regimen gives alternative in treatment safely administered
 
 Exoskeleton sleeves for different parts of the anatomy
+
+The question is if metal can be changed into a flexible derivative of a synthetic polymer, can a compressor sleeve act as an exoskeleton?

@@ -526,3 +526,6 @@ Lightweight Exoskeleton sleeves for different parts of the anatomy
 The question is if metal can be changed into a flexible derivative of a synthetic polymer, can a compressor sleeve act as an exoskeleton?
 
 If needed holographics could be used to weaponized a star Operation Star of Bethlehem/Wormwood
+
+Speed of Light Travel
+Upon reaching the speed of light  for the momentum kick is not only to reflect light but to alleviate the mass of the protons and carry a microscopic holographic message and coordinated information technology that can take a sample upon arrival at a new destination and deploy the holographics projecting them into animation to reality as is said in the mathematical model a three stage engine is proposed with the different properties and speeds of light combined
